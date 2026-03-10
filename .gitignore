@@ -1,0 +1,21 @@
+# Node
+node_modules
+dist
+.cache
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Foundry
+out
+cache
+broadcast
+
+# Logs
+npm-debug.log
+yarn-error.log
+
+# OS
+.DS_Store
